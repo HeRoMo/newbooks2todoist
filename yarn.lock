@@ -2975,9 +2975,9 @@ eslint-plugin-import@2.32.0:
     tsconfig-paths "^3.15.0"
 
 eslint-plugin-jest@^29.0.0:
-  version "29.19.0"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-jest/-/eslint-plugin-jest-29.19.0.tgz#8633383544bf03a3f1a065622b22c352f183871c"
-  integrity sha512-BbIM+ME1tK6aCQjca91D81dwFz/MIr/5b9nHxpu3F3SghrzCD9JhvnRqZeVkaTwTBXfYk3IlIcjb6TpoCAmnEg==
+  version "29.19.2"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-jest/-/eslint-plugin-jest-29.19.2.tgz#2d1e5042634aef7aa69c4ca9ab27474cd1aa8afb"
+  integrity sha512-bFAjEYusHKyIs4q6BH6UiVBaxUmoJapEL8LjnLaKgglr2TiuZ1nCGB7j/CGvRev07pRkSp3yoYNFkbupGvatYA==
   dependencies:
     "@typescript-eslint/utils" "^8.0.0"
 
